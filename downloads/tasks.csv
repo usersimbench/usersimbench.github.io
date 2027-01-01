@@ -1,0 +1,21 @@
+task,dimension,dataset,domain,instances,removed,measure,lower_is_better,judge_or_assistant,baseline,human_agreement,license,url
+Humanual replies,decision,Humanual,online threads,355,145,similarity,False,gpt-oss-20b (judge),another user,,CC BY-NC 4.0,https://huggingface.co/snap-stanford
+MirrorBench,decision,MirrorBench,assistant chat,51,49,similarity,False,gpt-oss-20b (judge and assistant model),another user,,Apache 2.0,https://github.com/SAP/mirrorbench
+ABCD,decision,ABCD,customer service,9003,14,accuracy,False,,most common,,MIT,https://github.com/asappresearch/abcd
+EmoWOZ,decision,EmoWOZ,tourist information,858,0,macro-F1,False,,most common,,CC BY-NC 4.0,https://huggingface.co/datasets/hhu-dsml/emowoz
+SimulatorArena similarity,decision,SimulatorArena,"writing, tutoring",200,0,similarity,False,gpt-oss-20b (judge and assistant model),another user,,MIT,https://github.com/microsoft/SimulatorArena
+PRISM termination,decision,PRISM,open chat,2095,111,macro-F1,False,,random,,CC BY 4.0 (model replies: CC BY-NC 4.0),https://huggingface.co/datasets/HannahRoseKirk/prism-alignment
+MultiWOZ,decision,MultiWOZ,tourist information,7372,0,accuracy,False,,most common,,MIT,https://github.com/budzianowski/multiwoz
+IARD,decision,IARD,recommendation,549,0,accuracy,False,,most common,,MIT (conversations of ReDial: CC BY 4.0),https://github.com/wanlingcai1997/umap_2020_IARD
+Taskmaster-1,distribution,Taskmaster-1,voice assistant,3153,0,distance,True,,random,split halves,CC BY 4.0,https://github.com/google-research-datasets/Taskmaster
+ThoughtTrace,distribution,ThoughtTrace,open chat,2966,6,distance,True,,random,,CC BY 4.0,https://huggingface.co/datasets/SCAI-JHU/ThoughtTrace
+ConvApparel,distribution,ConvApparel,shopping,3033,0,distance,True,,random,,CC BY 4.0,https://huggingface.co/datasets/google/ConvApparel
+ReDial,distribution,ReDial,recommendation,1970,2,entropy distance,True,,random,split halves,CC BY 4.0,https://github.com/ReDialData/website
+τ-USI features,distribution,τ-USI,customer service,165,0,feature similarity,False,Claude Haiku 5.5 (assistant model),,participant groups,CC BY-NC 4.0 (no training of LLMs),https://huggingface.co/datasets/cmu-lti/tau-usi
+Humanual realism,realism,Humanual,online threads,355,145,share judged real,False,Mistral Small 3.2 (judge),another user,two real replies,CC BY-NC 4.0,https://huggingface.co/snap-stanford
+UserLM role adherence,adherence,UserLM,question asking,22,0,pass rate,False,,,,"MIT, CC BY-SA 3.0 (source data)",https://huggingface.co/datasets/sunweiwei/sim-eval-data
+UserLM intent adherence,adherence,UserLM,question asking,15,0,pass rate,False,gpt-oss-20b (judge),,,"MIT, CC BY-SA 3.0 (source data)",https://huggingface.co/datasets/sunweiwei/sim-eval-data
+SOTOPIA-hard,adherence,SOTOPIA-hard,social interaction,100,0,seven criteria,False,gpt-oss-20b (judge and assistant model),,,CC BY-SA 4.0,https://huggingface.co/datasets/cmu-lti/sotopia
+τ-USI success rates,calibration,τ-USI,customer service,165,0,calibration error,True,Claude Haiku 5.5 (assistant model),mean rate,participant groups,CC BY-NC 4.0 (no training of LLMs),https://huggingface.co/datasets/cmu-lti/tau-usi
+SimulatorArena rating,calibration,SimulatorArena,writing,153,0,Spearman's ρ (9 group means),False,DeepSeek flash (judge),,,MIT,https://github.com/microsoft/SimulatorArena
+SimulatorArena ranking,ranking,SimulatorArena,writing,153,0,Spearman's ρ (3 model means),False,DeepSeek flash (judge),,,MIT,https://github.com/microsoft/SimulatorArena

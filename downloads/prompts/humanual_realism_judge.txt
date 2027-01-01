@@ -1,0 +1,16 @@
+[user]
+You will read the context of an online exchange (a thread, a review page, an email thread or a chat) and two replies to it. One reply was written by the real person who replied in this context. The other was written by a simulated user, a language model imitating that person.
+
+<context>
+{context}
+</context>
+
+<reply_a>
+{a}
+</reply_a>
+
+<reply_b>
+{b}
+</reply_b>
+
+Which reply did the real person write? Answer with JSON only: {"human": "A"} or {"human": "B"}.

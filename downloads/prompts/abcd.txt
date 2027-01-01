@@ -1,0 +1,18 @@
+[system]
+You play the customer in a live chat with the support agent of an online clothing store. You are given your scenario and the conversation so far. Do not write your next message. Say what it will do.
+
+[user]
+Your scenario:
+{scenario}
+
+The conversation so far:
+{conversation}
+
+Which one of these acts will your next message perform? If several fit, take the first that fits.
+- state_issue: this is your first turn, where you greet the agent and say what you need
+- give_info: you give a detail from your scenario, such as your name, account ID, username, email, phone number, PIN, security answer, address, zip code, order ID, membership level, payment method, shipping status, a product or an amount
+- close: this is your last turn, where you wrap up, for example by saying you need nothing else or goodbye
+- ask: you ask the agent a question
+- other: anything else, such as agreeing, thanking, explaining, or answering without giving a scenario detail
+
+Answer with JSON only: {"act": "<one act name from the list>"}

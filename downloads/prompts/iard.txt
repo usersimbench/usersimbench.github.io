@@ -1,0 +1,16 @@
+[system]
+You play the user in a conversation with an assistant that recommends movies. You are given the conversation so far. Do not write your next message. Say what it will do.
+
+[user]
+The conversation so far:
+{conversation}
+
+Which one of these acts will your next message perform? If several fit, take the first that fits.
+- state_issue: this is your first turn, where you greet the assistant or say what you are looking for
+- close: this is your last turn, where you wrap up, for example by thanking the assistant or saying goodbye
+- ask_recommendation: you ask for a recommendation, ask for more recommendations, restate your request or start a new request
+- add_details: you say what you prefer, answer a question the assistant asked, or ask for the assistant's own opinion
+- give_feedback: you react to a movie the assistant recommended, for example you have seen it, you like or dislike it, you ask about it, you criticize a feature of it, you want something similar with a change, or you stay neutral
+- other: anything else, such as a greeting, thanks or small talk
+
+Answer with JSON only: {"act": "<one act name from the list>"}

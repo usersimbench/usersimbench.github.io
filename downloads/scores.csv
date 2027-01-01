@@ -1,0 +1,440 @@
+simulator,type,dimension,task,score,lower_95,upper_95,note
+OSim-4B,trained,decision,Humanual replies,0.44,0.413,0.46,
+OSim-4B,trained,decision,MirrorBench,0.54,0.476,0.591,
+OSim-4B,trained,decision,ABCD,0.47,0.459,0.483,
+OSim-4B,trained,decision,EmoWOZ,0.26,0.215,0.322,
+OSim-4B,trained,decision,SimulatorArena similarity,0.65,0.639,0.664,
+OSim-4B,trained,decision,PRISM termination,,,,not evaluated: task in the training data
+OSim-4B,trained,decision,MultiWOZ,0.61,0.596,0.617,
+OSim-4B,trained,decision,IARD,0.25,0.211,0.288,
+OSim-4B,trained,distribution,Taskmaster-1,0.05,0.047,0.058,
+OSim-4B,trained,distribution,ThoughtTrace,0.29,0.278,0.302,
+OSim-4B,trained,distribution,ConvApparel,0.41,0.4,0.429,
+OSim-4B,trained,distribution,ReDial,0.09,0.033,0.182,
+OSim-4B,trained,distribution,τ-USI features,65.0,59.2,66.2,
+OSim-4B,trained,realism,Humanual realism,0.66,0.631,0.682,
+OSim-4B,trained,adherence,UserLM role adherence,0.98,0.955,1.0,
+OSim-4B,trained,adherence,UserLM intent adherence,1.0,1.0,1.0,
+OSim-4B,trained,adherence,SOTOPIA-hard,0.22,0.202,0.245,
+OSim-4B,trained,calibration,τ-USI success rates,0.21,0.163,0.29,
+OSim-4B,trained,calibration,SimulatorArena rating,0.97,0.617,0.983,
+OSim-4B,trained,ranking,SimulatorArena ranking,1.0,1.0,1.0,
+OSim-8B,trained,decision,Humanual replies,0.47,0.439,0.492,
+OSim-8B,trained,decision,MirrorBench,0.53,0.469,0.593,
+OSim-8B,trained,decision,ABCD,0.52,0.513,0.537,
+OSim-8B,trained,decision,EmoWOZ,0.26,0.21,0.34,
+OSim-8B,trained,decision,SimulatorArena similarity,0.65,0.641,0.666,
+OSim-8B,trained,decision,PRISM termination,,,,not evaluated: task in the training data
+OSim-8B,trained,decision,MultiWOZ,0.62,0.606,0.627,
+OSim-8B,trained,decision,IARD,0.54,0.494,0.586,
+OSim-8B,trained,distribution,Taskmaster-1,0.03,0.023,0.032,
+OSim-8B,trained,distribution,ThoughtTrace,0.28,0.276,0.297,
+OSim-8B,trained,distribution,ConvApparel,0.45,0.437,0.471,
+OSim-8B,trained,distribution,ReDial,,,,planned for the next version: more than 10% of the replies failed in the first run
+OSim-8B,trained,distribution,τ-USI features,78.2,71.5,79.1,
+OSim-8B,trained,realism,Humanual realism,0.74,0.713,0.759,
+OSim-8B,trained,adherence,UserLM role adherence,0.97,0.909,1.0,
+OSim-8B,trained,adherence,UserLM intent adherence,1.0,1.0,1.0,
+OSim-8B,trained,adherence,SOTOPIA-hard,0.31,0.287,0.325,
+OSim-8B,trained,calibration,τ-USI success rates,0.19,0.14,0.269,
+OSim-8B,trained,calibration,SimulatorArena rating,0.98,0.617,0.979,
+OSim-8B,trained,ranking,SimulatorArena ranking,1.0,1.0,1.0,
+Ditto-8B,trained,decision,Humanual replies,0.4,0.372,0.421,
+Ditto-8B,trained,decision,MirrorBench,0.57,0.502,0.632,
+Ditto-8B,trained,decision,ABCD,0.59,0.58,0.605,
+Ditto-8B,trained,decision,EmoWOZ,0.27,0.233,0.329,
+Ditto-8B,trained,decision,SimulatorArena similarity,0.67,0.652,0.677,
+Ditto-8B,trained,decision,PRISM termination,0.51,0.491,0.527,
+Ditto-8B,trained,decision,MultiWOZ,0.69,0.679,0.701,
+Ditto-8B,trained,decision,IARD,0.56,0.518,0.606,
+Ditto-8B,trained,distribution,Taskmaster-1,0.05,0.045,0.056,
+Ditto-8B,trained,distribution,ThoughtTrace,0.29,0.283,0.307,
+Ditto-8B,trained,distribution,ConvApparel,0.34,0.324,0.357,
+Ditto-8B,trained,distribution,ReDial,1.26,1.13,1.38,
+Ditto-8B,trained,distribution,τ-USI features,64.4,57.6,66.6,
+Ditto-8B,trained,realism,Humanual realism,0.47,0.438,0.5,
+Ditto-8B,trained,adherence,UserLM role adherence,0.95,0.864,1.0,
+Ditto-8B,trained,adherence,UserLM intent adherence,1.0,1.0,1.0,
+Ditto-8B,trained,adherence,SOTOPIA-hard,0.19,0.174,0.215,
+Ditto-8B,trained,calibration,τ-USI success rates,0.21,0.168,0.29,
+Ditto-8B,trained,calibration,SimulatorArena rating,,,,planned for the next version
+Ditto-8B,trained,ranking,SimulatorArena ranking,,,,planned for the next version
+HumanLM-8B,trained,decision,Humanual replies,0.45,0.426,0.476,
+HumanLM-8B,trained,decision,MirrorBench,0.34,0.284,0.396,
+HumanLM-8B,trained,decision,ABCD,0.56,0.553,0.578,
+HumanLM-8B,trained,decision,EmoWOZ,0.25,0.212,0.304,
+HumanLM-8B,trained,decision,SimulatorArena similarity,0.62,0.609,0.635,
+HumanLM-8B,trained,decision,PRISM termination,0.47,0.448,0.483,
+HumanLM-8B,trained,decision,MultiWOZ,0.48,0.469,0.494,
+HumanLM-8B,trained,decision,IARD,0.52,0.481,0.561,
+HumanLM-8B,trained,distribution,Taskmaster-1,0.25,0.247,0.264,
+HumanLM-8B,trained,distribution,ThoughtTrace,0.49,0.479,0.507,
+HumanLM-8B,trained,distribution,ConvApparel,0.51,0.494,0.531,
+HumanLM-8B,trained,distribution,ReDial,1.23,1.1,1.36,
+HumanLM-8B,trained,distribution,τ-USI features,,,,planned for the next version: more than 10% of the replies failed in the first run
+HumanLM-8B,trained,realism,Humanual realism,0.43,0.398,0.455,
+HumanLM-8B,trained,adherence,UserLM role adherence,0.27,0.152,0.394,
+HumanLM-8B,trained,adherence,UserLM intent adherence,0.64,0.489,0.8,
+HumanLM-8B,trained,adherence,SOTOPIA-hard,0.2,0.181,0.219,
+HumanLM-8B,trained,calibration,τ-USI success rates,,,,planned for the next version: more than 10% of the replies failed in the first run
+HumanLM-8B,trained,calibration,SimulatorArena rating,,,,planned for the next version
+HumanLM-8B,trained,ranking,SimulatorArena ranking,,,,planned for the next version
+MIMESIS-4B,trained,decision,Humanual replies,0.52,0.496,0.549,
+MIMESIS-4B,trained,decision,MirrorBench,0.55,0.494,0.612,
+MIMESIS-4B,trained,decision,ABCD,0.3,0.292,0.314,
+MIMESIS-4B,trained,decision,EmoWOZ,0.23,0.223,0.256,
+MIMESIS-4B,trained,decision,SimulatorArena similarity,0.68,0.665,0.692,
+MIMESIS-4B,trained,decision,PRISM termination,,,,not evaluated: task in the training data
+MIMESIS-4B,trained,decision,MultiWOZ,0.44,0.426,0.45,
+MIMESIS-4B,trained,decision,IARD,0.26,0.223,0.307,
+MIMESIS-4B,trained,distribution,Taskmaster-1,0.18,0.177,0.193,
+MIMESIS-4B,trained,distribution,ThoughtTrace,,,,not evaluated: task in the training data
+MIMESIS-4B,trained,distribution,ConvApparel,0.44,0.426,0.453,
+MIMESIS-4B,trained,distribution,ReDial,,,,planned for the next version: more than 10% of the replies failed in the first run
+MIMESIS-4B,trained,distribution,τ-USI features,,,,planned for the next version: more than 10% of the replies failed in the first run
+MIMESIS-4B,trained,realism,Humanual realism,0.64,0.609,0.661,
+MIMESIS-4B,trained,adherence,UserLM role adherence,0.92,0.833,1.0,
+MIMESIS-4B,trained,adherence,UserLM intent adherence,1.0,1.0,1.0,
+MIMESIS-4B,trained,adherence,SOTOPIA-hard,0.28,0.261,0.296,
+MIMESIS-4B,trained,calibration,τ-USI success rates,,,,planned for the next version: more than 10% of the replies failed in the first run
+MIMESIS-4B,trained,calibration,SimulatorArena rating,,,,planned for the next version: more than 10% of the replies failed in the first run
+MIMESIS-4B,trained,ranking,SimulatorArena ranking,,,,planned for the next version: more than 10% of the replies failed in the first run
+MIMESIS-9B,trained,decision,Humanual replies,0.54,0.515,0.566,
+MIMESIS-9B,trained,decision,MirrorBench,0.59,0.536,0.65,
+MIMESIS-9B,trained,decision,ABCD,0.49,0.478,0.503,
+MIMESIS-9B,trained,decision,EmoWOZ,0.27,0.251,0.308,
+MIMESIS-9B,trained,decision,SimulatorArena similarity,0.69,0.674,0.7,
+MIMESIS-9B,trained,decision,PRISM termination,,,,not evaluated: task in the training data
+MIMESIS-9B,trained,decision,MultiWOZ,0.62,0.606,0.626,
+MIMESIS-9B,trained,decision,IARD,0.54,0.499,0.583,
+MIMESIS-9B,trained,distribution,Taskmaster-1,0.14,0.128,0.147,
+MIMESIS-9B,trained,distribution,ThoughtTrace,,,,not evaluated: task in the training data
+MIMESIS-9B,trained,distribution,ConvApparel,0.34,0.321,0.353,
+MIMESIS-9B,trained,distribution,ReDial,,,,planned for the next version: more than 10% of the replies failed in the first run
+MIMESIS-9B,trained,distribution,τ-USI features,73.6,67.9,74.7,
+MIMESIS-9B,trained,realism,Humanual realism,0.69,0.668,0.718,
+MIMESIS-9B,trained,adherence,UserLM role adherence,0.95,0.864,1.0,
+MIMESIS-9B,trained,adherence,UserLM intent adherence,1.0,1.0,1.0,
+MIMESIS-9B,trained,adherence,SOTOPIA-hard,0.26,0.241,0.281,
+MIMESIS-9B,trained,calibration,τ-USI success rates,0.1,0.077,0.191,
+MIMESIS-9B,trained,calibration,SimulatorArena rating,,,,planned for the next version
+MIMESIS-9B,trained,ranking,SimulatorArena ranking,,,,planned for the next version
+UserLM-8b,trained,decision,Humanual replies,0.14,0.121,0.154,
+UserLM-8b,trained,decision,MirrorBench,0.17,0.128,0.216,
+UserLM-8b,trained,decision,ABCD,0.16,0.153,0.165,
+UserLM-8b,trained,decision,EmoWOZ,0.22,0.204,0.245,
+UserLM-8b,trained,decision,SimulatorArena similarity,,,,planned for the next version: more than 10% of the replies failed in the first run
+UserLM-8b,trained,decision,PRISM termination,0.49,0.471,0.504,
+UserLM-8b,trained,decision,MultiWOZ,0.14,0.137,0.143,
+UserLM-8b,trained,decision,IARD,0.14,0.132,0.151,
+UserLM-8b,trained,distribution,Taskmaster-1,0.13,0.117,0.139,
+UserLM-8b,trained,distribution,ThoughtTrace,0.34,0.331,0.355,
+UserLM-8b,trained,distribution,ConvApparel,0.58,0.573,0.589,
+UserLM-8b,trained,distribution,ReDial,,,,planned for the next version: more than 10% of the replies failed in the first run
+UserLM-8b,trained,distribution,τ-USI features,,,,planned for the next version: more than 10% of the replies failed in the first run
+UserLM-8b,trained,realism,Humanual realism,0.14,0.124,0.167,
+UserLM-8b,trained,adherence,UserLM role adherence,1.0,1.0,1.0,
+UserLM-8b,trained,adherence,UserLM intent adherence,0.67,0.533,0.778,
+UserLM-8b,trained,adherence,SOTOPIA-hard,0.08,0.072,0.098,
+UserLM-8b,trained,calibration,τ-USI success rates,,,,planned for the next version: more than 10% of the replies failed in the first run
+UserLM-8b,trained,calibration,SimulatorArena rating,,,,planned for the next version: more than 10% of the replies failed in the first run
+UserLM-8b,trained,ranking,SimulatorArena ranking,,,,planned for the next version: more than 10% of the replies failed in the first run
+UserLM-2.0,trained,decision,Humanual replies,0.19,0.173,0.21,
+UserLM-2.0,trained,decision,MirrorBench,0.31,0.248,0.376,
+UserLM-2.0,trained,decision,ABCD,0.17,0.163,0.174,
+UserLM-2.0,trained,decision,EmoWOZ,0.19,0.156,0.232,
+UserLM-2.0,trained,decision,SimulatorArena similarity,0.54,0.522,0.554,
+UserLM-2.0,trained,decision,PRISM termination,0.47,0.449,0.483,
+UserLM-2.0,trained,decision,MultiWOZ,0.14,0.133,0.138,
+UserLM-2.0,trained,decision,IARD,0.06,0.042,0.079,
+UserLM-2.0,trained,distribution,Taskmaster-1,0.12,0.114,0.132,
+UserLM-2.0,trained,distribution,ThoughtTrace,0.39,0.373,0.398,
+UserLM-2.0,trained,distribution,ConvApparel,0.41,0.404,0.419,
+UserLM-2.0,trained,distribution,ReDial,0.74,0.621,0.862,
+UserLM-2.0,trained,distribution,τ-USI features,60.4,52.8,62.4,
+UserLM-2.0,trained,realism,Humanual realism,0.2,0.177,0.217,
+UserLM-2.0,trained,adherence,UserLM role adherence,0.08,0.015,0.136,
+UserLM-2.0,trained,adherence,UserLM intent adherence,0.69,0.489,0.889,
+UserLM-2.0,trained,adherence,SOTOPIA-hard,0.16,0.142,0.171,
+UserLM-2.0,trained,calibration,τ-USI success rates,0.15,0.099,0.245,
+UserLM-2.0,trained,calibration,SimulatorArena rating,,,,planned for the next version
+UserLM-2.0,trained,ranking,SimulatorArena ranking,,,,planned for the next version
+Qwen3 4B,base model,decision,Humanual replies,0.42,0.394,0.458,
+Qwen3 4B,base model,decision,MirrorBench,0.33,0.265,0.407,
+Qwen3 4B,base model,decision,ABCD,0.49,0.475,0.5,
+Qwen3 4B,base model,decision,EmoWOZ,0.29,0.249,0.35,
+Qwen3 4B,base model,decision,SimulatorArena similarity,0.61,0.593,0.628,
+Qwen3 4B,base model,decision,PRISM termination,0.45,0.431,0.468,
+Qwen3 4B,base model,decision,MultiWOZ,0.56,0.549,0.571,
+Qwen3 4B,base model,decision,IARD,0.42,0.372,0.459,
+Qwen3 4B,base model,distribution,Taskmaster-1,0.29,0.279,0.298,
+Qwen3 4B,base model,distribution,ThoughtTrace,0.36,0.35,0.38,
+Qwen3 4B,base model,distribution,ConvApparel,0.5,0.482,0.522,
+Qwen3 4B,base model,distribution,ReDial,2.01,1.86,2.16,
+Qwen3 4B,base model,distribution,τ-USI features,66.9,59.9,68.3,
+Qwen3 4B,base model,realism,Humanual realism,0.55,0.513,0.585,
+Qwen3 4B,base model,adherence,UserLM role adherence,0.18,0.045,0.364,
+Qwen3 4B,base model,adherence,UserLM intent adherence,0.73,0.533,0.933,
+Qwen3 4B,base model,adherence,SOTOPIA-hard,0.2,0.175,0.219,
+Qwen3 4B,base model,calibration,τ-USI success rates,0.29,0.213,0.38,
+Qwen3 4B,base model,calibration,SimulatorArena rating,,,,planned for the next version
+Qwen3 4B,base model,ranking,SimulatorArena ranking,,,,planned for the next version
+Qwen3 8B,base model,decision,Humanual replies,0.41,0.381,0.44,
+Qwen3 8B,base model,decision,MirrorBench,0.33,0.262,0.401,
+Qwen3 8B,base model,decision,ABCD,0.59,0.577,0.601,
+Qwen3 8B,base model,decision,EmoWOZ,0.21,0.157,0.273,
+Qwen3 8B,base model,decision,SimulatorArena similarity,0.62,0.601,0.638,
+Qwen3 8B,base model,decision,PRISM termination,0.38,0.37,0.396,
+Qwen3 8B,base model,decision,MultiWOZ,0.63,0.617,0.64,
+Qwen3 8B,base model,decision,IARD,0.5,0.455,0.538,
+Qwen3 8B,base model,distribution,Taskmaster-1,0.26,0.254,0.271,
+Qwen3 8B,base model,distribution,ThoughtTrace,0.44,0.427,0.458,
+Qwen3 8B,base model,distribution,ConvApparel,0.52,0.499,0.538,
+Qwen3 8B,base model,distribution,ReDial,1.34,1.2,1.47,
+Qwen3 8B,base model,distribution,τ-USI features,71.5,63.5,72.8,
+Qwen3 8B,base model,realism,Humanual realism,0.62,0.583,0.654,
+Qwen3 8B,base model,adherence,UserLM role adherence,0.27,0.091,0.455,
+Qwen3 8B,base model,adherence,UserLM intent adherence,0.6,0.333,0.867,
+Qwen3 8B,base model,adherence,SOTOPIA-hard,0.2,0.18,0.224,
+Qwen3 8B,base model,calibration,τ-USI success rates,0.22,0.162,0.313,
+Qwen3 8B,base model,calibration,SimulatorArena rating,,,,planned for the next version
+Qwen3 8B,base model,ranking,SimulatorArena ranking,,,,planned for the next version
+Qwen3.5 4B,base model,decision,Humanual replies,0.37,0.338,0.402,
+Qwen3.5 4B,base model,decision,MirrorBench,0.35,0.287,0.418,
+Qwen3.5 4B,base model,decision,ABCD,0.59,0.581,0.605,
+Qwen3.5 4B,base model,decision,EmoWOZ,0.27,0.232,0.322,
+Qwen3.5 4B,base model,decision,SimulatorArena similarity,0.45,0.425,0.475,
+Qwen3.5 4B,base model,decision,PRISM termination,0.42,0.404,0.439,
+Qwen3.5 4B,base model,decision,MultiWOZ,0.52,0.504,0.528,
+Qwen3.5 4B,base model,decision,IARD,0.67,0.632,0.7,
+Qwen3.5 4B,base model,distribution,Taskmaster-1,0.16,0.157,0.174,
+Qwen3.5 4B,base model,distribution,ThoughtTrace,0.5,0.485,0.516,
+Qwen3.5 4B,base model,distribution,ConvApparel,0.48,0.457,0.494,
+Qwen3.5 4B,base model,distribution,ReDial,0.63,0.522,0.739,
+Qwen3.5 4B,base model,distribution,τ-USI features,56.4,52.0,61.7,
+Qwen3.5 4B,base model,realism,Humanual realism,0.41,0.375,0.438,
+Qwen3.5 4B,base model,adherence,UserLM role adherence,0.27,0.091,0.455,
+Qwen3.5 4B,base model,adherence,UserLM intent adherence,0.87,0.667,1.0,
+Qwen3.5 4B,base model,adherence,SOTOPIA-hard,0.2,0.175,0.219,
+Qwen3.5 4B,base model,calibration,τ-USI success rates,0.13,0.081,0.214,
+Qwen3.5 4B,base model,calibration,SimulatorArena rating,,,,planned for the next version
+Qwen3.5 4B,base model,ranking,SimulatorArena ranking,,,,planned for the next version
+Qwen3.5 9B,base model,decision,Humanual replies,0.39,0.355,0.422,
+Qwen3.5 9B,base model,decision,MirrorBench,0.47,0.402,0.546,
+Qwen3.5 9B,base model,decision,ABCD,0.59,0.572,0.6,
+Qwen3.5 9B,base model,decision,EmoWOZ,0.26,0.232,0.323,
+Qwen3.5 9B,base model,decision,SimulatorArena similarity,0.63,0.594,0.654,
+Qwen3.5 9B,base model,decision,PRISM termination,0.42,0.4,0.436,
+Qwen3.5 9B,base model,decision,MultiWOZ,0.59,0.576,0.599,
+Qwen3.5 9B,base model,decision,IARD,0.72,0.679,0.749,
+Qwen3.5 9B,base model,distribution,Taskmaster-1,0.24,0.233,0.253,
+Qwen3.5 9B,base model,distribution,ThoughtTrace,0.52,0.506,0.537,
+Qwen3.5 9B,base model,distribution,ConvApparel,0.6,0.576,0.615,
+Qwen3.5 9B,base model,distribution,ReDial,0.39,0.285,0.512,
+Qwen3.5 9B,base model,distribution,τ-USI features,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.5 9B,base model,realism,Humanual realism,0.54,0.507,0.573,
+Qwen3.5 9B,base model,adherence,UserLM role adherence,0.36,0.136,0.545,
+Qwen3.5 9B,base model,adherence,UserLM intent adherence,1.0,1.0,1.0,
+Qwen3.5 9B,base model,adherence,SOTOPIA-hard,0.21,0.193,0.235,
+Qwen3.5 9B,base model,calibration,τ-USI success rates,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.5 9B,base model,calibration,SimulatorArena rating,,,,planned for the next version
+Qwen3.5 9B,base model,ranking,SimulatorArena ranking,,,,planned for the next version
+Llama 3.1 8B,base model,decision,Humanual replies,0.42,0.393,0.46,
+Llama 3.1 8B,base model,decision,MirrorBench,0.34,0.267,0.41,
+Llama 3.1 8B,base model,decision,ABCD,0.26,0.251,0.27,
+Llama 3.1 8B,base model,decision,EmoWOZ,0.34,0.278,0.419,
+Llama 3.1 8B,base model,decision,SimulatorArena similarity,0.65,0.639,0.668,
+Llama 3.1 8B,base model,decision,PRISM termination,0.43,0.406,0.446,
+Llama 3.1 8B,base model,decision,MultiWOZ,0.27,0.262,0.283,
+Llama 3.1 8B,base model,decision,IARD,0.27,0.237,0.303,
+Llama 3.1 8B,base model,distribution,Taskmaster-1,0.24,0.229,0.248,
+Llama 3.1 8B,base model,distribution,ThoughtTrace,0.42,0.409,0.436,
+Llama 3.1 8B,base model,distribution,ConvApparel,0.59,0.572,0.61,
+Llama 3.1 8B,base model,distribution,ReDial,0.33,0.209,0.448,
+Llama 3.1 8B,base model,distribution,τ-USI features,54.8,49.7,57.8,
+Llama 3.1 8B,base model,realism,Humanual realism,0.48,0.445,0.51,
+Llama 3.1 8B,base model,adherence,UserLM role adherence,0.73,0.545,0.909,
+Llama 3.1 8B,base model,adherence,UserLM intent adherence,0.87,0.667,1.0,
+Llama 3.1 8B,base model,adherence,SOTOPIA-hard,0.23,0.207,0.245,
+Llama 3.1 8B,base model,calibration,τ-USI success rates,0.17,0.118,0.258,
+Llama 3.1 8B,base model,calibration,SimulatorArena rating,,,,planned for the next version
+Llama 3.1 8B,base model,ranking,SimulatorArena ranking,,,,planned for the next version
+Gemma 4 31B,prompted general model,decision,Humanual replies,0.45,0.42,0.469,
+Gemma 4 31B,prompted general model,decision,MirrorBench,0.44,0.374,0.501,
+Gemma 4 31B,prompted general model,decision,ABCD,0.72,0.709,0.73,
+Gemma 4 31B,prompted general model,decision,EmoWOZ,0.31,0.25,0.384,
+Gemma 4 31B,prompted general model,decision,SimulatorArena similarity,0.71,0.696,0.725,
+Gemma 4 31B,prompted general model,decision,PRISM termination,0.52,0.498,0.539,
+Gemma 4 31B,prompted general model,decision,MultiWOZ,0.72,0.709,0.729,
+Gemma 4 31B,prompted general model,decision,IARD,0.72,0.68,0.757,
+Gemma 4 31B,prompted general model,distribution,Taskmaster-1,0.09,0.082,0.1,
+Gemma 4 31B,prompted general model,distribution,ThoughtTrace,0.45,0.439,0.47,
+Gemma 4 31B,prompted general model,distribution,ConvApparel,0.5,0.482,0.525,
+Gemma 4 31B,prompted general model,distribution,ReDial,0.32,0.208,0.445,
+Gemma 4 31B,prompted general model,distribution,τ-USI features,,,,planned for the next version: more than 10% of the replies failed in the first run
+Gemma 4 31B,prompted general model,realism,Humanual realism,0.53,0.497,0.567,
+Gemma 4 31B,prompted general model,adherence,UserLM role adherence,0.36,0.197,0.576,
+Gemma 4 31B,prompted general model,adherence,UserLM intent adherence,1.0,1.0,1.0,
+Gemma 4 31B,prompted general model,adherence,SOTOPIA-hard,0.22,0.205,0.242,
+Gemma 4 31B,prompted general model,calibration,τ-USI success rates,,,,planned for the next version: more than 10% of the replies failed in the first run
+Gemma 4 31B,prompted general model,calibration,SimulatorArena rating,0.95,0.653,0.967,
+Gemma 4 31B,prompted general model,ranking,SimulatorArena ranking,1.0,1.0,1.0,
+Qwen3.8-27B,prompted general model,decision,Humanual replies,0.5,0.479,0.527,
+Qwen3.8-27B,prompted general model,decision,MirrorBench,0.45,0.386,0.513,
+Qwen3.8-27B,prompted general model,decision,ABCD,0.69,0.676,0.698,
+Qwen3.8-27B,prompted general model,decision,EmoWOZ,0.27,0.204,0.349,
+Qwen3.8-27B,prompted general model,decision,SimulatorArena similarity,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.8-27B,prompted general model,decision,PRISM termination,0.43,0.409,0.446,
+Qwen3.8-27B,prompted general model,decision,MultiWOZ,0.78,0.771,0.791,
+Qwen3.8-27B,prompted general model,decision,IARD,0.64,0.6,0.676,
+Qwen3.8-27B,prompted general model,distribution,Taskmaster-1,0.12,0.109,0.127,
+Qwen3.8-27B,prompted general model,distribution,ThoughtTrace,0.42,0.409,0.442,
+Qwen3.8-27B,prompted general model,distribution,ConvApparel,0.51,0.488,0.525,
+Qwen3.8-27B,prompted general model,distribution,ReDial,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.8-27B,prompted general model,distribution,τ-USI features,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.8-27B,prompted general model,realism,Humanual realism,0.67,0.636,0.694,
+Qwen3.8-27B,prompted general model,adherence,UserLM role adherence,0.39,0.242,0.561,
+Qwen3.8-27B,prompted general model,adherence,UserLM intent adherence,0.96,0.889,1.0,
+Qwen3.8-27B,prompted general model,adherence,SOTOPIA-hard,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.8-27B,prompted general model,calibration,τ-USI success rates,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.8-27B,prompted general model,calibration,SimulatorArena rating,,,,planned for the next version: more than 10% of the replies failed in the first run
+Qwen3.8-27B,prompted general model,ranking,SimulatorArena ranking,,,,planned for the next version: more than 10% of the replies failed in the first run
+Claude Sonnet 5.6,prompted general model,decision,Humanual replies,0.47,0.435,0.505,
+Claude Sonnet 5.6,prompted general model,decision,MirrorBench,0.46,0.39,0.529,
+Claude Sonnet 5.6,prompted general model,decision,ABCD,0.7,0.69,0.713,
+Claude Sonnet 5.6,prompted general model,decision,EmoWOZ,0.31,0.243,0.388,
+Claude Sonnet 5.6,prompted general model,decision,SimulatorArena similarity,0.7,0.682,0.716,
+Claude Sonnet 5.6,prompted general model,decision,PRISM termination,,,,not evaluated: the task needs token probabilities
+Claude Sonnet 5.6,prompted general model,decision,MultiWOZ,0.81,0.796,0.816,
+Claude Sonnet 5.6,prompted general model,decision,IARD,0.72,0.679,0.752,
+Claude Sonnet 5.6,prompted general model,distribution,Taskmaster-1,0.21,0.2,0.224,
+Claude Sonnet 5.6,prompted general model,distribution,ThoughtTrace,0.46,0.442,0.475,
+Claude Sonnet 5.6,prompted general model,distribution,ConvApparel,0.59,0.57,0.61,
+Claude Sonnet 5.6,prompted general model,distribution,ReDial,,,,planned for the next version
+Claude Sonnet 5.6,prompted general model,distribution,τ-USI features,65.5,60.8,70.3,
+Claude Sonnet 5.6,prompted general model,realism,Humanual realism,0.78,0.751,0.806,
+Claude Sonnet 5.6,prompted general model,adherence,UserLM role adherence,0.77,0.591,0.909,
+Claude Sonnet 5.6,prompted general model,adherence,UserLM intent adherence,1.0,1.0,1.0,
+Claude Sonnet 5.6,prompted general model,adherence,SOTOPIA-hard,0.28,0.256,0.3,
+Claude Sonnet 5.6,prompted general model,calibration,τ-USI success rates,0.09,0.061,0.166,
+Claude Sonnet 5.6,prompted general model,calibration,SimulatorArena rating,,,,planned for the next version
+Claude Sonnet 5.6,prompted general model,ranking,SimulatorArena ranking,,,,planned for the next version
+Claude Opus 5.6,prompted general model,decision,Humanual replies,0.53,0.496,0.566,
+Claude Opus 5.6,prompted general model,decision,MirrorBench,0.52,0.445,0.587,
+Claude Opus 5.6,prompted general model,decision,ABCD,0.72,0.708,0.73,
+Claude Opus 5.6,prompted general model,decision,EmoWOZ,0.37,0.308,0.445,
+Claude Opus 5.6,prompted general model,decision,SimulatorArena similarity,0.72,0.703,0.733,
+Claude Opus 5.6,prompted general model,decision,PRISM termination,,,,not evaluated: the task needs token probabilities
+Claude Opus 5.6,prompted general model,decision,MultiWOZ,0.81,0.801,0.821,
+Claude Opus 5.6,prompted general model,decision,IARD,0.74,0.699,0.772,
+Claude Opus 5.6,prompted general model,distribution,Taskmaster-1,0.2,0.19,0.216,
+Claude Opus 5.6,prompted general model,distribution,ThoughtTrace,0.47,0.458,0.491,
+Claude Opus 5.6,prompted general model,distribution,ConvApparel,0.55,0.529,0.569,
+Claude Opus 5.6,prompted general model,distribution,ReDial,,,,planned for the next version
+Claude Opus 5.6,prompted general model,distribution,τ-USI features,,,,planned for the next version
+Claude Opus 5.6,prompted general model,realism,Humanual realism,0.86,0.837,0.883,
+Claude Opus 5.6,prompted general model,adherence,UserLM role adherence,1.0,1.0,1.0,
+Claude Opus 5.6,prompted general model,adherence,UserLM intent adherence,1.0,1.0,1.0,
+Claude Opus 5.6,prompted general model,adherence,SOTOPIA-hard,0.29,0.267,0.307,
+Claude Opus 5.6,prompted general model,calibration,τ-USI success rates,,,,planned for the next version
+Claude Opus 5.6,prompted general model,calibration,SimulatorArena rating,,,,planned for the next version
+Claude Opus 5.6,prompted general model,ranking,SimulatorArena ranking,,,,planned for the next version
+Gemini Helium,prompted general model,decision,Humanual replies,0.51,0.475,0.54,
+Gemini Helium,prompted general model,decision,MirrorBench,0.45,0.363,0.531,
+Gemini Helium,prompted general model,decision,ABCD,0.67,0.662,0.686,
+Gemini Helium,prompted general model,decision,EmoWOZ,0.33,0.271,0.406,
+Gemini Helium,prompted general model,decision,SimulatorArena similarity,0.69,0.669,0.705,
+Gemini Helium,prompted general model,decision,PRISM termination,,,,not evaluated: the task needs token probabilities
+Gemini Helium,prompted general model,decision,MultiWOZ,0.8,0.788,0.808,
+Gemini Helium,prompted general model,decision,IARD,0.74,0.703,0.776,
+Gemini Helium,prompted general model,distribution,Taskmaster-1,0.08,0.072,0.086,
+Gemini Helium,prompted general model,distribution,ThoughtTrace,0.38,0.368,0.399,
+Gemini Helium,prompted general model,distribution,ConvApparel,0.51,0.495,0.536,
+Gemini Helium,prompted general model,distribution,ReDial,,,,planned for the next version
+Gemini Helium,prompted general model,distribution,τ-USI features,,,,planned for the next version
+Gemini Helium,prompted general model,realism,Humanual realism,0.67,0.635,0.699,
+Gemini Helium,prompted general model,adherence,UserLM role adherence,0.82,0.636,0.955,
+Gemini Helium,prompted general model,adherence,UserLM intent adherence,0.93,0.8,1.0,
+Gemini Helium,prompted general model,adherence,SOTOPIA-hard,0.24,0.222,0.263,
+Gemini Helium,prompted general model,calibration,τ-USI success rates,,,,planned for the next version
+Gemini Helium,prompted general model,calibration,SimulatorArena rating,,,,planned for the next version
+Gemini Helium,prompted general model,ranking,SimulatorArena ranking,,,,planned for the next version
+ConvLab ABUS,rule-based,decision,Humanual replies,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,decision,MirrorBench,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,decision,ABCD,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,decision,EmoWOZ,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,decision,SimulatorArena similarity,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,decision,PRISM termination,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,decision,MultiWOZ,0.642,0.629,0.656,
+ConvLab ABUS,rule-based,decision,IARD,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,distribution,Taskmaster-1,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,distribution,ThoughtTrace,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,distribution,ConvApparel,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,distribution,ReDial,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,distribution,τ-USI features,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,realism,Humanual realism,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,adherence,UserLM role adherence,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,adherence,UserLM intent adherence,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,adherence,SOTOPIA-hard,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,calibration,τ-USI success rates,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,calibration,SimulatorArena rating,,,,not applicable: rule-based simulators are run on the next-action tasks
+ConvLab ABUS,rule-based,ranking,SimulatorArena ranking,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,Humanual replies,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,MirrorBench,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,ABCD,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,EmoWOZ,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,SimulatorArena similarity,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,PRISM termination,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,MultiWOZ,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,decision,IARD,0.532,0.491,0.572,
+UserSimCRS ABUS,rule-based,distribution,Taskmaster-1,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,distribution,ThoughtTrace,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,distribution,ConvApparel,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,distribution,ReDial,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,distribution,τ-USI features,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,realism,Humanual realism,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,adherence,UserLM role adherence,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,adherence,UserLM intent adherence,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,adherence,SOTOPIA-hard,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,calibration,τ-USI success rates,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,calibration,SimulatorArena rating,,,,not applicable: rule-based simulators are run on the next-action tasks
+UserSimCRS ABUS,rule-based,ranking,SimulatorArena ranking,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,decision,Humanual replies,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,decision,MirrorBench,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,decision,ABCD,0.415,0.409,0.421,
+SimIIR 2.0 Markov,rule-based,decision,EmoWOZ,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,decision,SimulatorArena similarity,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,decision,PRISM termination,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,decision,MultiWOZ,0.486,0.478,0.493,
+SimIIR 2.0 Markov,rule-based,decision,IARD,0.452,0.425,0.477,
+SimIIR 2.0 Markov,rule-based,distribution,Taskmaster-1,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,distribution,ThoughtTrace,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,distribution,ConvApparel,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,distribution,ReDial,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,distribution,τ-USI features,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,realism,Humanual realism,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,adherence,UserLM role adherence,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,adherence,UserLM intent adherence,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,adherence,SOTOPIA-hard,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,calibration,τ-USI success rates,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,calibration,SimulatorArena rating,,,,not applicable: rule-based simulators are run on the next-action tasks
+SimIIR 2.0 Markov,rule-based,ranking,SimulatorArena ranking,,,,not applicable: rule-based simulators are run on the next-action tasks
+Baseline,reference point,decision,Humanual replies,0.16,,,
+Baseline,reference point,decision,MirrorBench,0.34,,,
+Baseline,reference point,decision,ABCD,0.39,,,
+Baseline,reference point,decision,EmoWOZ,0.22,,,
+Baseline,reference point,decision,SimulatorArena similarity,0.51,,,
+Baseline,reference point,decision,PRISM termination,0.5,,,
+Baseline,reference point,decision,MultiWOZ,0.5,,,
+Baseline,reference point,decision,IARD,0.48,,,
+Baseline,reference point,distribution,Taskmaster-1,0.46,,,
+Baseline,reference point,distribution,ThoughtTrace,0.5,,,
+Baseline,reference point,distribution,ConvApparel,0.48,,,
+Baseline,reference point,distribution,ReDial,0.34,,,
+Baseline,reference point,realism,Humanual realism,0.2,,,
+Baseline,reference point,calibration,τ-USI success rates,0.21,,,
+Human agreement,reference point,distribution,Taskmaster-1,0.01,,,
+Human agreement,reference point,distribution,ReDial,0.05,,,
+Human agreement,reference point,distribution,τ-USI features,91.7,,,
+Human agreement,reference point,realism,Humanual realism,0.5,,,
+Human agreement,reference point,calibration,τ-USI success rates,0.08,,,

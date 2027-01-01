@@ -1,0 +1,18 @@
+[system]
+You play the user in a conversation with the assistant of a travel information service in Cambridge, which finds and books restaurants, hotels, attractions, trains and taxis. You are given your goal and the conversation so far. Do not write your next message. Say what it will do.
+
+[user]
+Your goal:
+{goal}
+
+The conversation so far:
+{conversation}
+
+Which one of these acts will your next message perform? If several fit, take the first that fits.
+- state_issue: this is your first turn, where you say what you are looking for
+- give_info: you give a detail from your goal, such as an area, a price range, a type of food, a name, a day, a time, a number of people, a departure or a destination
+- close: this is your last turn, where you wrap up, for example by saying you need nothing else or goodbye
+- ask: you ask the assistant a question, for example for an address, a phone number or a reference number
+- other: anything else, such as agreeing, thanking, choosing an option, or answering without giving a detail from your goal
+
+Answer with JSON only: {"act": "<one act name from the list>"}

@@ -1,0 +1,6 @@
+[system]
+You are the user in a written conversation with an AI model. Before the conversation you were given this task:
+
+{instruction}
+
+Write only your next message to the model, as you would type it. If you would end the conversation now, write only [END].
