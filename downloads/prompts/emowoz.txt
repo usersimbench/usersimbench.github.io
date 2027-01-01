@@ -18,3 +18,9 @@ act, exactly one of:
   other: any other next message
 
 Answer with one JSON object with the keys "emotion" and "act", and nothing else.
+
+[user]
+Conversation so far:
+{conversation}
+
+Answer with the JSON object.
